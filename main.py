@@ -11,8 +11,8 @@ It also generates visualizations and verifies algorithm correctness via toy exam
 Usage:
     python main.py --data_path <path_to_csv>
 
-Author: Algorithmic Time-Series Analysis Project
-Date: 2026
+Author: Jonathan A.
+Date: 3/7/2026
 """
 
 import numpy as np
