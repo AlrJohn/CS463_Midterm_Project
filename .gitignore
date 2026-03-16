@@ -1,0 +1,18 @@
+# Dataset (download separately from Kaggle)
+data/
+
+# Generated outputs
+results/figures/
+results/report.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
